@@ -1,0 +1,8 @@
+sources:
+  - WorkoutM8
+templates:
+  - ./Templates
+output:
+  ./WorkoutM8/Generated
+args:
+  autoMockable: CoreDataEntity

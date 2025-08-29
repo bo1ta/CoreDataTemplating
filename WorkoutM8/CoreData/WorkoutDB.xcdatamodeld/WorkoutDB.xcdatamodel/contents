@@ -1,0 +1,8 @@
+<?xml version='1.0' encoding='utf-8'?>
+<model type="com.apple.IDECoreDataModeler.DataModel" documentVersion="1.0" lastSavedToolsVersion="23788.4" systemVersion="24F74" minimumToolsVersion="Automatic" sourceLanguage="Swift" usedWithSwiftData="YES" userDefinedModelVersionIdentifier="">
+  <entity name="UserEntity" representedClassName="UserEntity" syncable="YES">
+    <attribute name="id" optional="NO" attributeType="String" />
+    <attribute name="username" optional="NO" attributeType="String" />
+    <attribute name="email" optional="NO" attributeType="String" />
+  </entity>
+</model>
